@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supervision IoT d’une serre | Mon portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+
+      <nav aria-label="Navigation principale">
+        <a href="../index.html#accueil">Accueil</a>
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-projet">
+    <a class="lien-retour" href="../index.html#projets">
+      ← Retour aux projets
+    </a>
+
+    <section class="details-projet">
+      <p class="sous-titre">Projet académique en équipe</p>
+      <h2>Supervision IoT et prédiction de pannes pour serre agricole</h2>
+
+      <p class="introduction-projet">
+        Ce projet consiste à collecter et superviser les données d’une serre,
+        puis à utiliser un modèle de machine learning pour prédire les pannes
+        de capteurs à partir de séries temporelles.
+      </p>
+
+      <h3>Architecture</h3>
+      <p>
+        Le système utilise un Raspberry Pi comme maître et un Arduino Uno R3
+        comme esclave. Un capteur DHT11 mesure les données de la serre.
+      </p>
+
+      <h3>Collecte et traitement des données</h3>
+      <ul>
+        <li>Collecte des données du capteur DHT11 avec l’Arduino Uno R3.</li>
+        <li>Transmission et traitement des données sur le Raspberry Pi.</li>
+        <li>Stockage des données dans InfluxDB.</li>
+        <li>Visualisation des mesures avec Grafana.</li>
+        <li>Communication avec le cloud via MQTT.</li>
+      </ul>
+
+      <h3>Prédiction des pannes</h3>
+      <p>
+        Un modèle LSTM analyse les séries temporelles pour détecter des
+        tendances et prédire les pannes potentielles des capteurs.
+      </p>
+
+      <h3>Technologies utilisées</h3>
+      <ul>
+        <li>Raspberry Pi</li>
+        <li>Arduino Uno R3</li>
+        <li>Capteur DHT11</li>
+        <li>InfluxDB et Grafana</li>
+        <li>MQTT</li>
+        <li>Machine learning et LSTM</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jumeau numérique d’une ligne d’extrusion | Mon portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+
+      <nav aria-label="Navigation principale">
+        <a href="../index.html#accueil">Accueil</a>
+        <a href="../index.html#experiences">Expériences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-projet">
+    <a class="lien-retour" href="../index.html#experiences">
+      ← Retour aux expériences
+    </a>
+
+    <section class="details-projet">
+      <p class="sous-titre">Stage d’application · ASSAPLAST</p>
+      <h2>Conception d’un jumeau numérique d’une ligne d’extrusion</h2>
+      <p class="lieu-experience">Kénitra, Maroc · 13 juillet – 13 septembre 2026</p>
+
+      <img
+        class="image-detail"
+        src="../images/stage-assaplast.jpg"
+        alt="Ligne d’extrusion étudiée pendant mon stage"
+      >
+
+      <h3>Présentation du stage</h3>
+      <p>
+        Conception d’un jumeau numérique d’une ligne d’extrusion afin de
+        visualiser son fonctionnement et de superviser ses données en temps réel.
+      </p>
+
+      <h3>Modélisation et supervision</h3>
+      <ul>
+        <li>Modélisation 3D de la machine avec Fusion 360 et Blender.</li>
+        <li>Intégration de la machine dans une scène de supervision Unity.</li>
+        <li>Création d’un tableau de bord temps réel et d’un panneau de prédiction.</li>
+      </ul>
+
+      <h3>Acquisition et communication</h3>
+      <ul>
+        <li>Acquisition des données par ESP32.</li>
+        <li>Lecture du variateur avec Modbus RTU sur RS-485.</li>
+        <li>Mesure de la pression matière avec un signal de 4–20 mA.</li>
+        <li>Mesure de la température de quatre zones avec des capteurs MAX6675 en SPI.</li>
+        <li>Communication MQTT avec Mosquitto : six topics et rafraîchissement toutes les cinq secondes.</li>
+      </ul>
+
+      <h3>Maintenance prédictive</h3>
+      <ul>
+        <li>
+          Développement de deux modèles LSTM pour estimer l’usure de la vis
+          et la température des quatre zones à dix minutes.
+        </li>
+        <li>Exécution de l’inférence sur une carte Linux avec ONNX Runtime.</li>
+        <li>Remplacement d’un modèle Random Forest par des modèles LSTM.</li>
+        <li>Ajout d’une alerte lorsque l’usure atteint 70 %.</li>
+        <li>Validation de bout en bout sur des données synthétiques.</li>
+      </ul>
+
+      <h3>Technologies utilisées</h3>
+      <p>
+        ESP32 · Modbus RTU · RS-485 · MQTT · Mosquitto · Fusion 360 · Blender ·
+        Unity · LSTM · ONNX Runtime
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </footer>
+</body>
+</html>

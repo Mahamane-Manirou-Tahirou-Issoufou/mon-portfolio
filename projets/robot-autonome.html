@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robot autonome | Mon portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+
+      <nav aria-label="Navigation principale">
+        <a href="../index.html#accueil">Accueil</a>
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-projet">
+    <a class="lien-retour" href="../index.html#projets">
+      ← Retour aux projets
+    </a>
+
+    <section class="details-projet">
+      <p class="sous-titre">Projet personnel</p>
+      <h2>Robot autonome à deux modes de conduite</h2>
+
+      <p class="introduction-projet">
+        Ce projet consiste à concevoir un robot capable de se déplacer
+        de manière autonome selon deux modes de conduite, avec la possibilité
+        de consulter son état et de le commander depuis un tableau de bord web.
+      </p>
+
+      <h3>Objectifs</h3>
+      <ul>
+        <li>Concevoir un robot mobile autonome.</li>
+        <li>Proposer deux modes de conduite sélectionnables.</li>
+        <li>Afficher l’état du robot en temps réel sur une interface web.</li>
+        <li>Permettre une commande manuelle depuis le tableau de bord.</li>
+      </ul>
+
+      <h3>Modes de conduite</h3>
+      <ul>
+        <li>
+          <strong>Suivi de ligne :</strong> le robot suit une ligne et détecte
+          les obstacles sur son trajet.
+        </li>
+        <li>
+          <strong>Détection d’obstacles :</strong> le robot se déplace en
+          détectant les obstacles, sans suivre de ligne.
+        </li>
+      </ul>
+
+      <h3>Architecture</h3>
+      <p>
+        La communication entre les deux cartes repose sur le protocole I2C.
+        L’Arduino UNO Q agit comme maître et l’Arduino Uno R3 comme esclave.
+        L’UNO Q assure également les fonctions Linux et Zephyr RTOS ainsi que
+        l’hébergement du tableau de bord web.
+      </p>
+
+      <h3>Matériel utilisé</h3>
+      <ul>
+        <li>Arduino UNO Q</li>
+        <li>Arduino Uno R3</li>
+        <li>Driver moteur L298N</li>
+        <li>Capteur ultrason</li>
+        <li>Capteurs infrarouges</li>
+        <li>Batteries lithium</li>
+      </ul>
+
+      <h3>Résultat attendu</h3>
+      <p>
+        Un robot pouvant basculer entre ses deux modes, transmettre son état
+        au tableau de bord et recevoir des commandes manuelles depuis
+        l’interface web.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Système d’alarme intelligent | Mon portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+
+      <nav aria-label="Navigation principale">
+        <a href="../index.html#accueil">Accueil</a>
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-projet">
+    <a class="lien-retour" href="../index.html#projets">
+      ← Retour aux projets
+    </a>
+
+    <section class="details-projet">
+      <p class="sous-titre">Projet personnel</p>
+      <h2>Système d’alarme de réveil intelligent</h2>
+
+      <p class="introduction-projet">
+        Ce système vérifie l’heure programmée et détecte la présence d’une
+        personne dans la pièce. À l’heure du réveil, le buzzer sonne uniquement
+        si le capteur PIR détecte une présence. Cette logique vise à éviter une
+        alarme inutile et à économiser de l’énergie.
+      </p>
+
+      <img
+        class="image-detail"
+        src="../images/alarme-intelligente.jpg"
+        alt="Montage de l’alarme avec Arduino UNO Q, capteur et écran LCD"
+      >
+
+      <h3>Fonctionnement</h3>
+      <ol>
+        <li>Le module RTC fournit la date et l’heure.</li>
+        <li>L’écran LCD affiche les informations de temps.</li>
+        <li>Le système compare l’heure actuelle à l’heure de réveil programmée.</li>
+        <li>À l’heure prévue, le capteur PIR vérifie la présence dans la pièce.</li>
+        <li>Le buzzer sonne si une présence est détectée.</li>
+        <li>En l’absence de présence, le buzzer reste éteint pour éviter une sonnerie inutile.</li>
+      </ol>
+
+      <h3>Matériel utilisé</h3>
+      <ul>
+        <li>Arduino UNO Q</li>
+        <li>Capteur de présence PIR</li>
+        <li>Module RTC</li>
+        <li>Écran LCD</li>
+        <li>Buzzer</li>
+      </ul>
+
+      <h3>Objectif du projet</h3>
+      <p>
+        Ajouter une détection de présence à une alarme de réveil afin
+        d’adapter son fonctionnement à l’occupation de la pièce.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </footer>
+</body>
+</html>

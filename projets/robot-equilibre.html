@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robot autoéquilibré à deux roues | Mon portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+
+      <nav aria-label="Navigation principale">
+        <a href="../index.html#accueil">Accueil</a>
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-projet">
+    <a class="lien-retour" href="../index.html#projets">
+      ← Retour aux projets
+    </a>
+
+    <section class="details-projet">
+      <p class="sous-titre">Projet personnel · En cours</p>
+      <h2>Robot autoéquilibré à deux roues</h2>
+
+      <p class="introduction-projet">
+        L’objectif de ce projet est de construire un robot à deux roues qui
+        maintient son équilibre grâce aux mesures d’un capteur inertiel et à
+        un algorithme de commande.
+      </p>
+
+      <img
+        class="image-detail"
+        src="../images/Sel_Balanc.jpeg"
+        alt="Illustration du robot autoéquilibré à deux roues"
+      >
+
+      <h3>Objectif</h3>
+      <p>
+        Le projet vise à comparer le comportement réel de deux méthodes de
+        commande appliquées au même robot : un régulateur PID, puis un
+        régulateur LQR.
+      </p>
+
+      <h3>Matériel prévu</h3>
+      <ul>
+        <li>Carte Arduino</li>
+        <li>Deux moteurs</li>
+        <li>Capteur inertiel MPU6050</li>
+        <li>Driver moteur L293D ou L298N</li>
+        <li>Châssis et alimentation adaptés au robot</li>
+      </ul>
+      <img
+        class="image-detail"
+        src="../images/self_Balancing_Material.jpeg"
+        alt="Materiel nécessaire pour le robot autoéquilibré à deux roues"
+      >
+      <img
+        class="image-detail"
+        src="../images/self_B_Roues.jpeg"
+        alt="les roues du robot autoéquilibré à deux roues"
+      >
+
+      <h3>Méthodes de commande</h3>
+
+      <h4>1. Régulateur PID</h4>
+      <p>
+        Le PID servira de première méthode de stabilisation. Ses paramètres
+        seront réglés pour contrôler l’inclinaison du robot et observer sa
+        réponse aux perturbations.
+      </p>
+
+      <h4>2. Régulateur LQR</h4>
+      <p>
+        Le LQR sera ensuite mis en œuvre pour comparer sa stabilisation et sa
+        réponse avec celles du PID, dans des conditions d’essai similaires.
+      </p>
+
+      <h3>Comparaison expérimentale</h3>
+      <p>
+        Les deux méthodes seront testées sur le même robot. La comparaison
+        pourra porter sur le temps de stabilisation, les oscillations,
+        la réaction aux perturbations et la capacité à rester en équilibre.
+      </p>
+
+      <p>
+        <strong>État du projet :</strong> conception et réalisation en cours.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </footer>
+</body>
+</html>

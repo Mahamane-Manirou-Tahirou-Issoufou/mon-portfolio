@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Tahirou Issoufou Mahamane Manirou</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+
+<body>
+  <div class="circuit-fond" aria-hidden="true">
+  <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+    <!-- Broches -->
+    <g class="circuit-broches">
+      <path d="M75 30V15 M100 30V15 M125 30V15 M150 30V15
+               M75 210V225 M100 210V225 M125 210V225 M150 210V225
+               M30 75H15 M30 100H15 M30 125H15 M30 150H15
+               M210 75H225 M210 100H225 M210 125H225 M210 150H225" />
+    </g>
+
+    <!-- Boîtier -->
+    <rect class="circuit-boitier" x="30" y="30" width="180" height="180" rx="25" />
+
+    <!-- Circuits intérieurs -->
+    <g class="circuit-pistes">
+      <path d="M75 85H110V115H165V75" />
+      <path d="M75 155H110V135H145V170H175" />
+      <path d="M130 85V105" />
+    </g>
+
+    <!-- Points de connexion -->
+    <g class="circuit-points">
+      <circle cx="75" cy="85" r="7" />
+      <circle cx="165" cy="75" r="7" />
+      <circle cx="75" cy="155" r="7" />
+      <circle cx="175" cy="170" r="7" />
+      <circle cx="130" cy="105" r="7" />
+    </g>
+  </svg>
+</div>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+      <div class="symboles-electriques" aria-label="Symboles électriques : résistance, condensateur et bobine">
+  <!-- Résistance -->
+  <svg viewBox="0 0 90 32" role="img" aria-label="Résistance">
+    <path d="M2 16H18L26 7L36 25L46 7L56 25L66 7L74 16H88" />
+  </svg>
+  <!-- Bobine -->
+  <svg viewBox="0 0 90 32" role="img" aria-label="Bobine">
+    <path d="M2 16H12
+             C12 2 32 2 32 16
+             C32 2 52 2 52 16
+             C52 2 72 2 72 16
+             H88" />
+  </svg>
+  <!-- Condensateur -->
+  <svg viewBox="0 0 90 32" role="img" aria-label="Condensateur">
+    <path d="M2 16H37M37 5V27M53 5V27M53 16H88" />
+  </svg>
+</div>
+
+      <nav aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#recherche">Recherche</a>
+        <a href="#contact">Contact</a>
+      
+      </nav>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <section class="presentation" id="apropos">
+      <div class="presentation-texte">
+        <p class="sous-titre">Bonjour, je m'appelle</p>
+        <h2>Tahirou Issoufou Mahamane Manirou</h2>
+        <p>
+          Élève ingénieur en systèmes embarqués et intelligence artificielle, guidé par la curiosité de comprendre comment les systèmes fonctionnent. J’aime partir d’un problème observé sur le terrain pour construire une solution concrète associant électronique, informatique embarquée et IA : supervision industrielle, maintenance prédictive, jumeaux numériques. Recherche d’un stage de fin d’études (PFE) de 6 mois, à partir de janvier 2027, en systèmes embarqués, IoT industriel ou intelligence artificielle appliquée.
+        </p>
+      </div>
+
+      <div class="presentation-photo">
+        <img src="images/ma-photo.jpeg" alt="Portrait de Tahirou">
+      </div>
+    </section>
+
+    <section class="competences" id="competences">
+  <h2>Mes compétences</h2>
+
+  <div class="competences-grille">
+    <article class="competence">
+      <h3>Protocoles de communication</h3>
+      <div class="competence-tags">
+        <span>PROFINET</span>
+        <span>Modbus</span>
+        <span>MQTT</span>
+        <span>I2C</span>
+      </div>
+    </article>
+
+    <article class="competence">
+      <h3>Systèmes embarqués</h3>
+      <div class="competence-tags">
+        <span>Logiciel embarqué</span>
+        <span>Firmware</span>
+        <span>Zephyr RTOS</span>
+        <span>Temps réel</span>
+      </div>
+    </article>
+
+    <article class="competence">
+      <h3>Intelligence artificielle</h3>
+      <div class="competence-tags">
+        <span>Machine Learning</span>
+        <span>Deep Learning (LSTM)</span>
+        <span>Séries temporelles</span>
+        <span>Maintenance prédictive</span>
+        <span>Jumeau numérique</span>
+      </div>
+    </article>
+
+    <article class="competence">
+      <h3>Hardware</h3>
+      <div class="competence-tags">
+        <span>Arduino</span>
+        <span>STM32</span>
+        <span>ESP32</span>
+        <span>DSP</span>
+        <span>FPGA</span>
+      </div>
+    </article>
+
+    <article class="competence">
+      <h3>Logiciels et langages</h3>
+      <div class="competence-tags">
+        <span>VHDL</span>
+        <span>Python</span>
+        <span>Embedded C</span>
+        <span>Zephyr RTOS</span>
+        <span>ROS 2</span>
+        <span>OpenCV</span>
+        <span>KiCad</span>
+        <span>MATLAB</span>
+      </div>
+    </article>
+
+    <article class="competence">
+      <h3>Développement web</h3>
+      <div class="competence-tags">
+        <span>Dart</span>
+        <span>HTML</span>
+        <span>Flutter</span>
+        <span>CSS</span>
+      </div>
+    </article>
+
+    <article class="competence">
+      <h3>Compétences personnelles</h3>
+      <div class="competence-tags">
+        <span>Intelligence émotionnelle</span>
+        <span>Curiosité</span>
+        <span>Esprit critique</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <section class="experiences" id="experiences">
+  <h2>Expériences professionnelles</h2>
+
+  <div class="experiences-grille">
+    <article class="carte-experience">
+      <img
+        class="image-experience"
+        src="images/stage-assaplast.jpg"
+        alt="Ligne d’extrusion étudiée pendant mon stage chez ASSAPLAST"
+      >
+
+      <div class="carte-experience-contenu">
+        <p class="type-experience">Stage d’application · ASSAPLAST</p>
+        <h3>Jumeau numérique d’une ligne d’extrusion</h3>
+        <p>Kénitra, Maroc · Juillet à septembre 2026</p>
+        <a href="experiences/stage-jumeau-numerique.html">
+          Voir les détails
+        </a>
+      </div>
+    </article>
+    <article class="carte-experience">
+  <img
+    class="image-experience"
+    src="images/stage-initiation.jpg"
+    alt="Découverte de l’environnement industriel chez ASSAPLAST"
+  >
+
+  <div class="carte-experience-contenu">
+    <p class="type-experience">Stage d’initiation · ASSAPLAST</p>
+    <h3>Découverte de l’environnement industriel</h3>
+    <p>Kénitra, Maroc · Juin à juillet 2025</p>
+    <a href="experiences/stage-initiation.html">
+      Voir les détails
+    </a>
+  </div>
+</article>
+  </div>
+</section>
+    <section class="projets" id="projets">
+  <h2>Mes projets</h2>
+
+  <div class="projets-grille">
+    <article class="carte-projet">
+  <img
+    class="image-projet"
+    src="images/robot-autonome.jpg"
+    alt="Robot autonome à deux modes de conduite"
+  >
+
+  <h3>Robot autonome à deux modes de conduite</h3>
+  <p>
+    Robot autonome avec deux modes de conduite et un tableau de bord web.
+  </p>
+
+  <a href="projets/robot-autonome.html">Voir les détails</a>
+</article>
+
+    <article class="carte-projet">
+  <img
+    class="image-projet"
+    src="images/serre-iot.jpg"
+    alt="Projet de supervision IoT d’une serre agricole"
+  >
+
+  <h3>Supervision IoT et prédiction de pannes pour serre agricole</h3>
+  <p>
+    Collecte et visualisation des données d’une serre, avec prédiction des
+    pannes de capteurs par un modèle LSTM.
+  </p>
+
+  <a href="projets/serre-iot.html">Voir les détails</a>
+</article>
+<article class="carte-projet">
+  <img
+    class="image-projet"
+    src="images/Sel_Balanc.jpeg"
+    alt="Illustration du robot autoéquilibré à deux roues"
+  >
+
+  <div class="carte-projet-contenu">
+    <p class="type-projet">Projet personnel · En cours</p>
+    <h3>Robot autoéquilibré à deux roues</h3>
+    <p>
+      Conception d’un robot autoéquilibré pour comparer physiquement
+      les performances de deux méthodes de commande : PID et LQR.
+    </p>
+    <a href="projets/robot-equilibre.html">Voir les détails</a>
+  </div>
+</article>
+<article class="carte-projet">
+  <img
+    class="image-projet"
+    src="images/pompe-irrigation-montage.jpg"
+    alt="Montage de commande à distance d’une pompe d’irrigation"
+  >
+
+  <div class="carte-projet-contenu">
+    <p class="type-projet">Projet personnel</p>
+    <h3>Commande à distance d’une pompe d’irrigation</h3>
+    <p>
+      Pilotage de la pompe depuis une application développée par mes soins,
+      avec affichage de la température et de l’humidité.
+    </p>
+    <a href="projets/pompe-irrigation.html">Voir les détails</a>
+  </div>
+</article>
+<article class="carte-projet">
+  <img
+    class="image-projet"
+    src="images/alarme-intelligente.jpg"
+    alt="Montage du système d’alarme intelligent avec Arduino UNO Q et écran LCD"
+  >
+
+  <div class="carte-projet-contenu">
+    <p class="type-projet">Projet personnel</p>
+    <h3>Système d’alarme de réveil intelligent</h3>
+    <p>
+      Une alarme qui sonne à l’heure programmée uniquement si le capteur
+      détecte une présence dans la pièce.
+    </p>
+    <a href="projets/alarme-intelligente.html">Voir les détails</a>
+  </div>
+</article>
+  </div>
+</section>
+<section class="recherche" id="recherche">
+  <h2>Centres d’intérêt en recherche</h2>
+
+  <p class="recherche-introduction">
+    Je m’intéresse à la conception de systèmes intelligents, connectés
+    et autonomes, à la croisée de plusieurs domaines.
+  </p>
+
+  <div class="recherche-tags">
+    <span>Robotique</span>
+    <span>Théorie de la commande</span>
+    <span>Systèmes cyberphysiques (CPS)</span>
+    <span>Internet des objets (IoT)</span>
+    <span>Automatisation</span>
+    <span>Systèmes autonomes</span>
+    <span>microsystèmes</span>
+  </div>
+</section>
+
+    <section class="contact" id="contact">
+      <h2>Me contacter</h2>
+
+      <p>
+        <strong>Adresse :</strong>
+        Maroc-Kénitra
+      </p>
+
+      <p>
+        <strong>Téléphone :</strong>
+        <a href="tel:+212656690017">+212 656 690 017</a>
+      </p>
+
+      <p>
+        <strong>Courriel :</strong>
+        <a href="mailto:tahiroumahamanemanirou@gmail.com">
+          tahiroumahamanemanirou@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <strong>LinkedIn :</strong>
+        <a
+          href="https://www.linkedin.com/in/mahamane-manirou-tahirou-93001743a/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Voir mon profil LinkedIn
+        </a>
+      </p>
+
+      <p>
+        <strong>GitHub :</strong>
+        <a
+          href="https://github.com/Mahamane-Manirou-Tahirou-Issoufou"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Voir mon profil GitHub
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+  <div class="footer-contenu">
+    <div class="footer-intro">
+      <h2>Me contacter</h2>
+      <p>Un projet ou une question ? Contacte-moi.</p>
+    </div>
+
+    <div class="footer-coordonnees">
+      <a href="mailto:tahiroumahamanemanirou@gmail.com" aria-label="M’envoyer un courriel">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 5h18v14H3z"></path>
+          <path d="m3 6 9 7 9-7"></path>
+        </svg>
+        <span>tahiroumahamanemanirou@gmail.com</span>
+      </a>
+
+      <a href="tel:+212656690017" aria-label="M’appeler">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 3h12v18H6z"></path>
+          <path d="M10 18h4"></path>
+        </svg>
+        <span>+212 656 690 017</span>
+      </a>
+
+      <p class="footer-adresse">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+          <circle cx="12" cy="10" r="2.5"></circle>
+        </svg>
+        <span>Maroc-Kénitra</span>
+      </p>
+    </div>
+
+    <div class="footer-reseaux">
+      <a
+        href="https://www.linkedin.com/in/mahamane-manirou-tahirou-93001743a/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Mon profil LinkedIn"
+        title="LinkedIn"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.5 9h3v12h-3zM9 9h3v1.7c.6-1.1 1.7-2 3.5-2 3.2 0 4 2.1 4 5V21h-3v-6.5c0-1.6-.3-3-2-3s-2.5 1.2-2.5 3V21H9z"></path>
+        </svg>
+      </a>
+
+      <a
+        href="https://github.com/Mahamane-Manirou-Tahirou-Issoufou"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Mon profil GitHub"
+        title="GitHub"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2a10 10 0 0 0-3.2 19.5v-2.2c-2.6.6-3.2-1.1-3.2-1.1-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.8.8.1-.6.4-1.1.6-1.3-2.1-.2-4.3-1.1-4.3-4.8 0-1.1.4-2 1-2.7-.1-.2-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.5.1 2.7.6.7 1 1.6 1 2.7 0 3.7-2.2 4.6-4.3 4.8.3.3.6.8.6 1.7v3.1A10 10 0 0 0 12 2Z"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </div>
+</footer>
+</body>
+</html>

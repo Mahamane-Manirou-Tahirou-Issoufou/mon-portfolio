@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commande à distance d’une pompe | Mon portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header>
+    <div class="barre-navigation">
+      <h1 class="logo">Mon portfolio</h1>
+
+      <nav aria-label="Navigation principale">
+        <a href="../index.html#accueil">Accueil</a>
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-projet">
+    <a class="lien-retour" href="../index.html#projets">
+      ← Retour aux projets
+    </a>
+
+    <section class="details-projet">
+      <p class="sous-titre">Projet personnel</p>
+      <h2>Commande à distance d’une pompe d’irrigation</h2>
+
+      <p class="introduction-projet">
+        Ce projet permet de consulter la température et l’humidité mesurées
+        par un capteur DHT11 et de commander à distance une pompe d’irrigation
+        depuis une application mobile que j’ai développée.
+      </p>
+
+      <figure>
+        <img
+          class="image-detail"
+          src="../images/pompe-irrigation-montage.jpg"
+          alt="Arduino UNO Q, montage électronique et écran LCD"
+        >
+        <figcaption>Montage électronique et affichage sur écran LCD.</figcaption>
+      </figure>
+
+      <h3>Fonctionnalités</h3>
+      <ul>
+        <li>Affichage de la température et de l’humidité mesurées par le DHT11.</li>
+        <li>Commande à distance de la pompe depuis l’application mobile.</li>
+        <li>Activation et désactivation de la pompe à l’aide d’un relais.</li>
+        <li>Affichage local des mesures et de l’état de la pompe sur l’écran LCD.</li>
+      </ul>
+
+      <h3>Matériel utilisé</h3>
+      <ul>
+        <li>Arduino UNO Q, avec microcontrôleur et Linux.</li>
+        <li>Capteur DHT11.</li>
+        <li>Pompe d’irrigation.</li>
+        <li>Module relais.</li>
+        <li>Écran LCD.</li>
+      </ul>
+
+      <h3>Application de commande</h3>
+      <p>
+        J’ai développé l’application moi-même. Elle affiche les mesures reçues,
+        l’état de connexion et l’état de la pompe, et permet de l’activer ou
+        de la désactiver à distance.
+      </p>
+
+      <figure>
+        <img
+          class="image-detail"
+          src="../images/pompe-irrigation-application.png"
+          alt="Application mobile de commande de la pompe d’irrigation"
+        >
+        <figcaption>Interface de l’application mobile.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer-bas">
+    <p>© 2026 Tahirou Issoufou Mahamane Manirou</p>
+  </footer>
+</body>
+</html>
